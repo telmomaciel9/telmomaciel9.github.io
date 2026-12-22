@@ -23,6 +23,6 @@ Depois abrir <http://localhost:8000>.
 
 - **Textos:** cada frase tem duas versões, `data-l="pt"` e `data-l="en"`. Mudar sempre as duas.
 - **Projetos:** cada um é um bloco `<details class="proj">`. A régie lê daí o nome, a cor (`--c` e `--t`), a miniatura (`data-thumb`), o resumo, os factos e as imagens (`.shot`). Para juntar um projeto basta copiar um bloco. Com mais de dez, acertar o número de colunas em `.bus`, no CSS.
-- **Fotografia:** substituir `assets/img/retrato.webp` (ideal: 1000×1000 ou maior) e `retrato-t.webp`.
+- **Fotografia:** substituir `assets/img/retrato.webp` (1100×1100) e `retrato-t.webp`.
 
 As imagens do Entre Linhas, da App Start Point, do Protocolo e do futsal usam dados fictícios.

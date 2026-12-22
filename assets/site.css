@@ -38,7 +38,7 @@ a{color:inherit;text-underline-offset:.18em}button{font:inherit;color:inherit;bo
 .cams{display:flex;gap:8px;padding-top:24px}
 .cams button{min-width:48px;min-height:40px;padding:0 14px;border-radius:5px;font-size:15px;font-weight:650;border:2px solid color-mix(in srgb,var(--t) 45%,transparent)}
 .cams button[aria-pressed=true]{background:var(--t);color:var(--c);border-color:var(--t)}.cams button:hover{border-color:var(--t)}
-.txt h1,.txt h2{font-size:clamp(34px,3.6vw,62px);margin-bottom:18px;overflow-wrap:break-word}.txt>p{max-width:38ch;margin-bottom:18px}.txt .hint{opacity:.82}.txt .links{margin:26px 0 0}
+.txt{position:relative;z-index:1}.txt h1,.txt h2{font-size:clamp(34px,3.6vw,62px);margin-bottom:18px;overflow-wrap:break-word}.txt>p{max-width:38ch;margin-bottom:18px}.txt .hint{opacity:.82}.txt .links{margin:26px 0 0}
 .txt .facts{margin:4px 0 0}.txt .note{font-size:16px;margin-top:16px}
 .txt.in>*{animation:up .42s cubic-bezier(.2,.8,.2,1) both}.txt.in>:nth-child(2){animation-delay:.05s}.txt.in>:nth-child(3){animation-delay:.1s}.txt.in>:nth-child(n+4){animation-delay:.15s}@keyframes up{from{opacity:0;transform:translateY(14px)}}
 .facts{font-weight:600}.facts li{padding:9px 0;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent)}
