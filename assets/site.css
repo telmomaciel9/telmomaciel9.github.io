@@ -38,7 +38,7 @@ a{color:inherit;text-underline-offset:.18em}button{font:inherit;color:inherit;bo
 .cams{display:flex;gap:8px;padding-top:24px}
 .cams button{min-width:48px;min-height:40px;padding:0 14px;border-radius:5px;font-size:15px;font-weight:650;border:2px solid color-mix(in srgb,var(--t) 45%,transparent)}
 .cams button[aria-pressed=true]{background:var(--t);color:var(--c);border-color:var(--t)}.cams button:hover{border-color:var(--t)}
-.txt{position:relative;z-index:1}.txt h1,.txt h2{font-size:clamp(34px,3.6vw,62px);margin-bottom:18px;overflow-wrap:break-word}.txt>p{max-width:38ch;margin-bottom:18px}.txt .hint{opacity:.82}.txt .links{margin:26px 0 0}
+.txt{position:relative;z-index:1;container-type:inline-size}.txt h1,.txt h2{font-size:clamp(34px,3.6vw,62px);margin-bottom:18px;overflow-wrap:break-word}.txt>p{max-width:38ch;margin-bottom:18px}.txt .hint{opacity:.82}.txt .links{margin:26px 0 0}
 .txt .facts{margin:4px 0 0}.txt .note{font-size:16px;margin-top:16px}
 .txt.in>*{animation:up .42s cubic-bezier(.2,.8,.2,1) both}.txt.in>:nth-child(2){animation-delay:.05s}.txt.in>:nth-child(3){animation-delay:.1s}.txt.in>:nth-child(n+4){animation-delay:.15s}@keyframes up{from{opacity:0;transform:translateY(14px)}}
 .facts{font-weight:600}.facts li{padding:9px 0;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent)}
@@ -52,7 +52,7 @@ a{color:inherit;text-underline-offset:.18em}button{font:inherit;color:inherit;bo
 
 /* Ecrãs com vários telemóveis */
 .phones{aspect-ratio:16/9;display:flex;gap:4%;justify-content:center;align-items:flex-start;padding:4.5% 4% 0;background:linear-gradient(120deg,#33256b,#8b2f77 60%,#f04a63)}
-.phones img{width:24%;height:auto;border-radius:clamp(8px,1vw,16px);box-shadow:0 18px 36px #0005}.phones img:nth-child(2){margin-top:3%}.phones.paper{background:#efe9df}.phones.paper img{border-radius:6px}.phones.violet{background:#dcd8fb}
+.phones img{width:24%;height:auto;border-radius:clamp(8px,1vw,16px);box-shadow:0 18px 36px #0005}.phones img:nth-child(2){margin-top:3%}.phones.paper{background:#efe9df}.phones.paper img{border-radius:6px}.phones.violet{background:#dcd8fb}.phones.four{gap:2.5%;padding:0 3%;align-items:center}.phones.four img:nth-child(2){margin-top:0}.phones.four img{width:21.6%}
 
 /* Lista de projetos */
 main section h2{font-size:clamp(34px,4.4vw,68px)}#projetos{padding-block:clamp(56px,8vw,112px) 36px}.sub{max-width:60ch;margin-top:18px;color:var(--mut)}
@@ -98,3 +98,5 @@ footer .bars{height:14px}footer p{padding-block:22px;color:var(--mut);font-size:
 .figs{gap:22px}.figs figure{grid-column:1/-1}.phones{gap:3%;padding-inline:3%}.phones img{width:28%}
 .run li{grid-template-columns:1fr}.run{padding-left:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after,::details-content{animation:none!important;transition:none!important}}
+
+@media(min-width:821px){.txt h1{font-size:clamp(26px,9.6cqw,56px)!important;line-height:1.05}}

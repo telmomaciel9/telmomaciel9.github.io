@@ -60,7 +60,7 @@
       const lead = document.createElement('p'); lead.innerHTML = p.querySelector('.lead').innerHTML;
       const links = document.createElement('p'); links.className = 'links';
       const story = p.querySelector('.story > div:not(.tech)'), ext = p.querySelector('.links .btn');
-      if (story) links.innerHTML = `<a class="btn" href="#${p.id}">${two('Ver como foi feito', 'See how it was made')}</a>`;
+      if (story) links.innerHTML = `<a class="btn" href="#${p.id}">${two('Ver detalhes', 'View details')}</a>`;
       if (ext) { const a = ext.cloneNode(true); if (story) a.className = 'lk'; links.append(a); }
       const note = p.querySelector('.note');
       txt.replaceChildren(h, lead, p.querySelector('.facts').cloneNode(true), ...(note ? [note.cloneNode(true)] : []), links);
@@ -114,7 +114,7 @@
   // Língua
   const label = () => {
     bus.setAttribute('aria-label', say('Projetos', 'Projects')); cams.setAttribute('aria-label', say('Imagens do projeto', 'Project images'));
-    document.title = say('Telmo Maciel, software que vai para o ar', 'Telmo Maciel, software that goes live');
+    document.title = say('Telmo Maciel | Desenvolvimento web e produção em direto', 'Telmo Maciel | Web development and live production');
   };
   cams.setAttribute('role', 'group');
   $('lang').onclick = () => {
