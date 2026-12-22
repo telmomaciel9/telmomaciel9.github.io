@@ -20,7 +20,6 @@
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'k';
     const pic = document.createElement('i'); pic.style.background = `${thumb} center/cover`;
-    if (!thumb.startsWith('url(')) pic.style.background = thumb;
     b.append(pic, Object.assign(document.createElement('span'), { innerHTML: label }));
     b.setAttribute('aria-pressed', i === 0);
     b.onclick = () => cut(i);
